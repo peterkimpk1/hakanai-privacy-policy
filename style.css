@@ -1,0 +1,148 @@
+:root {
+  color-scheme: light;
+  --paper: #f5efe2;
+  --paper-edge: #ede5d2;
+  --ink: #2b2a26;
+  --ink-soft: #5a5852;
+  --ink-faint: #8a8780;
+  --amber: #c98a4b;
+  --rule: #d9d0bc;
+  --max: 36rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Charter, "Iowan Old Style", Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  line-height: 1.55;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+main {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 4rem 1.5rem 6rem;
+}
+
+header {
+  margin-bottom: 3rem;
+}
+
+h1 {
+  font-size: 2.25rem;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  margin: 0 0 0.5rem;
+  font-weight: 500;
+}
+
+.subtitle {
+  font-style: italic;
+  color: var(--ink-soft);
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin: 2.5rem 0 0.75rem;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--amber);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+ul {
+  margin: 0 0 1rem;
+  padding: 0 0 0 1.25rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+dl {
+  margin: 0 0 1rem;
+}
+
+dt {
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+dt:first-child {
+  margin-top: 0;
+}
+
+dd {
+  margin: 0.25rem 0 0;
+  color: var(--ink-soft);
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background: var(--rule);
+  margin: 3rem 0;
+}
+
+footer {
+  margin-top: 4rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+  font-size: 0.875rem;
+  color: var(--ink-faint);
+}
+
+footer a {
+  color: var(--ink-faint);
+  text-decoration-color: var(--ink-faint);
+}
+
+.lede {
+  font-size: 1.125rem;
+  color: var(--ink-soft);
+}
+
+.nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0 0;
+  font-size: 1.125rem;
+}
+
+.nav-list li {
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  main { padding: 3rem 1.25rem 4rem; }
+  h1 { font-size: 2rem; }
+}
